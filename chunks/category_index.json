@@ -1,0 +1,97 @@
+{
+  "home_audio": [
+    "Nest Audio",
+    "Nest Audio Commands",
+    "Google Nest Hub Max",
+    "Google Nest Mini",
+    "Chromecast with Google TV",
+    "Nest Hub (2nd Gen)",
+    "Google Store - Pixel, Chromecast, and more",
+    "Sleep Sensing for Nest Hub (2nd gen)"
+  ],
+  "smart_home_accessories": [
+    "Philips Hue Smart Plug",
+    "Nest x Yale Lock"
+  ],
+  "home_security": [
+    "Nest Protect - Smart Smoke & CO Alarm",
+    "Nest Aware",
+    "Nest Cam with floodlight (wired)",
+    "Nest Doorbell",
+    "Nest Protect 2nd Gen Smoke + CO Alarm",
+    "Nest x Yale Lock",
+    "Nest Cam (indoor, wired)",
+    "Nest Cam Stand for Nest Cam (battery)",
+    "Nest Doorbell (wired or battery)",
+    "Wasserstein Anti-Theft Mount for Nest Cam (wired or battery)",
+    "Nest Connect - Range Extender for Detect & Guard"
+  ],
+  "networking": [
+    "Google Wifi Home Router",
+    "Google Wifi",
+    "Nest Wifi Pro"
+  ],
+  "phones": [
+    "Pixel 6a",
+    "Bellroy Leather Case for Pixel 7",
+    "Bellroy Leather Case for Pixel 7 Pro",
+    "Case-Mate Tough Clear Case for Pixel 7",
+    "Case-Mate Tough Clear Case for Pixel 7 Pro",
+    "Google Pixel 7",
+    "Pixel 7a",
+    "Google Pixel 7 Pro"
+  ],
+  "accessories": [
+    "Bellroy Leather Case for Pixel 7",
+    "Stretch band",
+    "Bellroy Leather Case for Pixel 7 Pro",
+    "Case-Mate Tough Clear Case for Pixel 7",
+    "Case-Mate Tough Clear Case for Pixel 7 Pro",
+    "Nest Cam Stand for Nest Cam (battery)",
+    "Wasserstein Anti-Theft Mount for Nest Cam (wired or battery)",
+    "Google Pixel Watch Active Band",
+    "Google Pixel Watch Crafted Leather Band",
+    "Google Pixel Watch Metal Links Band",
+    "30W USB-C Power Adapter",
+    "Indoor Power Adapter for Nest Hello",
+    "Google Pixel Watch Woven Band"
+  ],
+  "watches": [
+    "Google Pixel Watch",
+    "Fitbit Versa 4 Smartwatch",
+    "Fitbit Charge 5 Advanced Health & Fitness Tracker",
+    "Fitbit Inspire 3",
+    "Google Pixel Watch Active Band",
+    "Google Pixel Watch Crafted Leather Band",
+    "Google Pixel Watch Metal Links Band",
+    "Google Pixel Watch Woven Band"
+  ],
+  "thermostat": [
+    "Nest Thermostats",
+    "Nest Thermostat",
+    "Nest Thermostat Trim Kit",
+    "Nest Power Connector",
+    "Nest Temperature Sensor"
+  ],
+  "services_policies": [
+    "Google Store Terms of Sale for Devices",
+    "Google Terms & Conditions for Trade-In Devices"
+  ],
+  "wearable_accessories": [
+    "Stretch band",
+    "Google Pixel Watch Active Band",
+    "Google Pixel Watch Crafted Leather Band",
+    "Google Pixel Watch Metal Links Band",
+    "Google Pixel Watch Woven Band"
+  ],
+  "packages_bundles": [
+    "Front Door Monitoring Package (Google Store)",
+    "Outdoor Monitoring Package"
+  ],
+  "earbuds": [
+    "Google Wireless Earbuds (Comparison between Pixel Buds Pro"
+  ],
+  "tablets": [
+    "Pixel Tablet"
+  ]
+}
